@@ -1,15 +1,14 @@
 User-agent: *
 Allow: /
 
+# Disallow admin area from crawling
+Disallow: /admin
+
 # Sitemap location
-Sitemap: https://zadedugate.com/sitemap.xml
+Sitemap: https://study-inegypt.com/sitemap.xml
+
+# Preferred host
+Host: study-inegypt.com
 
 # Crawl-delay for better server performance
 Crawl-delay: 1
-
-# Allow all search engines to index our Study in Egypt content
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /

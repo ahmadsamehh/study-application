@@ -16,6 +16,7 @@ const openSans = Open_Sans({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://study-inegypt.com"),
   title: "التعلم في مصر | Study in Egypt | ZAD Edugate - بوابتك للدراسة في الجامعات المصرية",
   description:
     "التعلم في مصر مع ZAD Edugate - شركة رائدة في خدمات Study in Egypt للطلاب الوافدين. نقدم خدمات شاملة للدراسة في الجامعات المصرية المعتمدة مع ضمان القبول والمتابعة حتى التخرج.",
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "ar_EG",
-    url: "https://zadedugate.com",
+    url: "https://study-inegypt.com",
     siteName: "ZAD Edugate - التعلم في مصر | Study in Egypt",
     title: "التعلم في مصر | Study in Egypt | ZAD Edugate - بوابتك للدراسة في الجامعات المصرية",
     description:
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
     images: ["/study-egypt-banner.jpeg"],
   },
   alternates: {
-    canonical: "https://zadedugate.com",
+    canonical: "https://study-inegypt.com",
   },
   other: {
     "google-site-verification": "your-google-verification-code",
@@ -65,7 +66,7 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl" className={`${workSans.variable} ${openSans.variable} antialiased`}>
       <head>
-        <link rel="canonical" href="https://zadedugate.com" />
+        <link rel="canonical" href="https://study-inegypt.com" />
         <meta name="geo.region" content="EG" />
         <meta name="geo.placename" content="Egypt" />
         <meta name="geo.position" content="30.0444;31.2357" />
@@ -82,9 +83,9 @@ export default function RootLayout({
               alternateName: ["زاد إيدجيت", "Study in Egypt", "التعلم في مصر"],
               description:
                 "شركة رائدة في التعلم في مصر وخدمات Study in Egypt للطلاب الوافدين في الجامعات المصرية المعتمدة",
-              url: "https://zadedugate.com",
-              logo: "https://zadedugate.com/zad-logo.jpeg",
-              image: "https://zadedugate.com/study-egypt-banner.jpeg",
+              url: "https://study-inegypt.com",
+              logo: "https://study-inegypt.com/zad-logo.jpeg",
+              image: "https://study-inegypt.com/study-egypt-banner.jpeg",
               telephone: "+201080360400",
               email: "zadedugate@gmail.com",
               address: {
