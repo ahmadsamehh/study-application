@@ -53,9 +53,11 @@ export const metadata: Metadata = {
     canonical: "https://study-inegypt.com",
   },
   other: {
-    "google-site-verification": "your-google-verification-code",
+    "google-site-verification": "google-site-verification=s7fv1IotpWG_KWViBBHFiVNB_ExZagX2ggE-vU2DGQg", // Replace with actual code from Google Search Console
   },
-    generator: 'v0.app'
+  verification: {
+    google: "s7fv1IotpWG_KWViBBHFiVNB_ExZagX2ggE-vU2DGQg", // Replace with actual code
+  },
 }
 
 export default function RootLayout({
@@ -73,6 +75,7 @@ export default function RootLayout({
         <meta name="ICBM" content="30.0444, 31.2357" />
       </head>
       <body>
+        {/* Organization Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -124,10 +127,55 @@ export default function RootLayout({
                 ],
               },
               keywords: "التعلم في مصر، study in egypt، الدراسة في مصر، الجامعات المصرية، egyptian universities",
-              sameAs: ["https://www.facebook.com/zadedugate", "https://www.instagram.com/zadedugate"],
+              sameAs: ["https://www.facebook.com/zadedugate11", "https://www.instagram.com/zadedugate"],
+              aggregateRating: {
+                "@type": "AggregateRating",
+                ratingValue: "4.9",
+                reviewCount: "150",
+                bestRating: "5",
+                worstRating: "1",
+              },
             }),
           }}
         />
+        
+        {/* Website Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "ZAD Edugate - التعلم في مصر",
+              url: "https://study-inegypt.com",
+              potentialAction: {
+                "@type": "SearchAction",
+                target: "https://study-inegypt.com/?s={search_term_string}",
+                "query-input": "required name=search_term_string",
+              },
+            }),
+          }}
+        />
+        
+        {/* Breadcrumb Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                {
+                  "@type": "ListItem",
+                  position: 1,
+                  name: "الرئيسية",
+                  item: "https://study-inegypt.com",
+                },
+              ],
+            }),
+          }}
+        />
+        
         {children}
       </body>
     </html>
