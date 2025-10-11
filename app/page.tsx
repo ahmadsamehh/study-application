@@ -23,6 +23,7 @@ import {
 import ContactForm from "@/components/contact-form"
 import AdminLogin from "@/components/admin-login"
 import LanguageSelector from "@/components/language-selector"
+import FAQSchema from "@/components/faq-schema"
 import { useRouter } from "next/navigation"
 import { getTranslation, type Language } from "@/lib/translations"
 
@@ -631,6 +632,9 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* FAQ Section */}
+        <FAQSchema />
 
         {/* Contact Section */}
         <section id="contact" className="py-20 px-4" aria-labelledby="contact-heading">
